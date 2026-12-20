@@ -12,8 +12,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@types/node": "^16.9.1",
-    "concurrently": "^6.2.1",
-    "nodemon": "^2.0.12"
+    "@types/node": "^16.18.126",
+    "concurrently": "^6.5.1",
+    "nodemon": "^2.0.22"
   }
 }
